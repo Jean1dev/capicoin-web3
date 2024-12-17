@@ -4,7 +4,7 @@ const RoadMap = () => {
             <div className="roadmap-header">
                 <h2>Roadmap</h2>
                 <p className="text text--standart text--regular ">
-                    Let’s look at the path ECAT will take on it's journey to take over the defi world.
+                    Let`&apos;`s look at the path ECAT will take on it`&apos;`s journey to take over the defi world.
                 </p>
             </div>
             <div className="road-body">
